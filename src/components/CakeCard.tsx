@@ -139,6 +139,11 @@ function PurchaseControls({
             <span className="text-muted-foreground text-xs">/ {sizeIn}\"</span>
           )}
         </div>
+        {cake.hideSizeSelector && cake.description && (
+          <p className="mt-1 text-xs leading-snug text-muted-foreground line-clamp-2">
+            {cake.description}
+          </p>
+        )}
         {!cake.hideSizeSelector && sizes.length > 0 && (
           <div className={compact ? "mt-1.5 sm:mt-2 max-w-full sm:max-w-[180px]" : "mt-3 max-w-[220px]"}>
             <Select value={String(sizeIn)} onValueChange={(v) => setSizeIn(Number(v))}>
@@ -251,7 +256,7 @@ function ProductDetailBody({
   Description: typeof DialogDescription;
 }) {
   const category = getCategoryBySlug(cake.categorySlug);
-  const detailDescription = category?.description ?? cake.description;
+  const detailDescription = cake.description || category?.description;
 
   return (
     <>

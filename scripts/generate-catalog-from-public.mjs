@@ -39,13 +39,13 @@ const CATEGORY_DISPLAY_NAME = {
 
 const CATEGORY_DEFAULTS = {
   "biscoff-cake": {
-    priceBySizeRm: { 6: 45, 8: 70, 10: 110 },
-    startingPriceRm: 45,
+    priceBySizeRm: { 6: 55, 8: 80, 10: 120 },
+    startingPriceRm: 55,
     hideSizeSelector: false,
   },
   "continental-economy-cake": {
-    priceBySizeRm: { 6: 40, 8: 58, 10: 100 },
-    startingPriceRm: 40,
+    priceBySizeRm: { 6: 45, 8: 65, 10: 110 },
+    startingPriceRm: 45,
     hideSizeSelector: false,
   },
   "custom-cake": { startingPriceRm: 55, hideSizeSelector: true },
@@ -107,7 +107,7 @@ const CAKE_CATEGORIES_BLOCK = `export const CAKE_CATEGORIES: CakeCategory[] = [
     slug: "pavlova-cake",
     name: "Pavlova Cake",
     description: "Delicate meringue layered with luscious cream and fresh fruits, creating the perfect balance of sweetness and freshness.",
-    startingPriceRm: 75,
+    startingPriceRm: 95,
   },
   {
     slug: "premium-economy-cake",
@@ -124,8 +124,8 @@ const CAKE_CATEGORIES_BLOCK = `export const CAKE_CATEGORIES: CakeCategory[] = [
   {
     slug: "wedding-engagement-cake",
     name: "Wedding & Engagement Cake",
-    description: "Elegant cakes crafted for your special day. Starting from RM120. Contact us via WhatsApp for a personalized quotation and custom design consultation.",
-    startingPriceRm: 120,
+    description: "Elegant cakes crafted for your special day. Starting from RM130. Contact us via WhatsApp for a personalized quotation and custom design consultation.",
+    startingPriceRm: 130,
   },
 ];`;
 

@@ -28,13 +28,13 @@ export const CAKE_CATEGORIES: CakeCategory[] = [
     slug: "biscoff-cake",
     name: "Biscoff Cake",
     description: "Fluffy vanilla sponge with rich Lotus Biscoff cream and crunchy biscuit topping.",
-    startingPriceRm: 45,
+    startingPriceRm: 55,
   },
   {
     slug: "continental-economy-cake",
     name: "Continental Economy Cake",
     description: "Classic continental-style cakes at a friendly price point.",
-    startingPriceRm: 40,
+    startingPriceRm: 45,
   },
   {
     slug: "custom-cake",
@@ -58,7 +58,7 @@ export const CAKE_CATEGORIES: CakeCategory[] = [
     slug: "pavlova-cake",
     name: "Pavlova Cake",
     description: "Delicate meringue layered with luscious cream and fresh fruits, creating the perfect balance of sweetness and freshness.",
-    startingPriceRm: 75,
+    startingPriceRm: 95,
   },
   {
     slug: "premium-economy-cake",
@@ -75,8 +75,8 @@ export const CAKE_CATEGORIES: CakeCategory[] = [
   {
     slug: "wedding-engagement-cake",
     name: "Wedding & Engagement Cake",
-    description: "Elegant cakes crafted for your special day. Starting from RM120. Contact us via WhatsApp for a personalized quotation and custom design consultation.",
-    startingPriceRm: 120,
+    description: "Elegant cakes crafted for your special day. Starting from RM130. Contact us via WhatsApp for a personalized quotation and custom design consultation.",
+    startingPriceRm: 130,
   },
 ];
 
@@ -85,14 +85,14 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "biscoff-cake",
     "categorySlug": "biscoff-cake",
     "name": "Biscoff Cake",
-    "startingPriceRm": 45,
-    "description": "Available sizes: 6\" RM45, 8\" RM70, 10\" RM110.",
+    "startingPriceRm": 55,
+    "description": "Available sizes: 6\" RM55, 8\" RM80, 10\" RM120.",
     "image": "/products/biscoff-cake/biscoff-cake.webp",
     "hideSizeSelector": false,
     "priceBySizeRm": {
-      "6": 45,
-      "8": 70,
-      "10": 110
+      "6": 55,
+      "8": 80,
+      "10": 120
     },
     "availableSizesIn": [
       6,
@@ -104,14 +104,14 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "continental-economy-cake-blueberry",
     "categorySlug": "continental-economy-cake",
     "name": "Blueberry",
-    "startingPriceRm": 40,
-    "description": "Available sizes: 6\" RM40, 8\" RM58, 10\" RM100.",
+    "startingPriceRm": 45,
+    "description": "Available sizes: 6\" RM45, 8\" RM65, 10\" RM110.",
     "image": "/products/continental-economy-cake/continental-economy-cake-blueberry.webp",
     "hideSizeSelector": false,
     "priceBySizeRm": {
-      "6": 40,
-      "8": 58,
-      "10": 100
+      "6": 45,
+      "8": 65,
+      "10": 110
     },
     "availableSizesIn": [
       6,
@@ -237,14 +237,14 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "continental-economy-cake-red-velvet-cheese",
     "categorySlug": "continental-economy-cake",
     "name": "Red Velvet Cheese",
-    "startingPriceRm": 40,
-    "description": "Available sizes: 6\" RM40, 8\" RM58, 10\" RM100.",
+    "startingPriceRm": 45,
+    "description": "Available sizes: 6\" RM45, 8\" RM65, 10\" RM110.",
     "image": "/products/continental-economy-cake/continental-economy-cake-red-velvet-cheese.webp",
     "hideSizeSelector": false,
     "priceBySizeRm": {
-      "6": 40,
-      "8": 58,
-      "10": 100
+      "6": 45,
+      "8": 65,
+      "10": 110
     },
     "availableSizesIn": [
       6,
@@ -256,14 +256,14 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "continental-economy-cake-tiramisu",
     "categorySlug": "continental-economy-cake",
     "name": "Tiramisu",
-    "startingPriceRm": 40,
-    "description": "Available sizes: 6\" RM40, 8\" RM58, 10\" RM100.",
+    "startingPriceRm": 45,
+    "description": "Available sizes: 6\" RM45, 8\" RM65, 10\" RM110.",
     "image": "/products/continental-economy-cake/continental-economy-cake-tiramisu.webp",
     "hideSizeSelector": false,
     "priceBySizeRm": {
-      "6": 40,
-      "8": 58,
-      "10": 100
+      "6": 45,
+      "8": 65,
+      "10": 110
     },
     "availableSizesIn": [
       6,
@@ -815,8 +815,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-assorted-cupcake",
     "categorySlug": "dessert",
     "name": "Assorted Cupcake",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "RM35 for 25 pieces.",
     "image": "/products/dessert/dessert-assorted-cupcake.webp",
     "hideSizeSelector": true
   },
@@ -824,8 +824,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-assorted-cupcake-2",
     "categorySlug": "dessert",
     "name": "Assorted Cupcake",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "RM35 for 25 pieces.",
     "image": "/products/dessert/dessert-assorted-cupcake-2.webp",
     "hideSizeSelector": true
   },
@@ -833,8 +833,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-assorted-cupcake-3",
     "categorySlug": "dessert",
     "name": "Assorted Cupcake",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "RM35 for 25 pieces.",
     "image": "/products/dessert/dessert-assorted-cupcake-3.webp",
     "hideSizeSelector": true
   },
@@ -842,8 +842,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-assorted-sandwich",
     "categorySlug": "dessert",
     "name": "Assorted Sandwich",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 20,
+    "description": "RM20 to RM35 for 16 pieces.",
     "image": "/products/dessert/dessert-assorted-sandwich.webp",
     "hideSizeSelector": true
   },
@@ -851,8 +851,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-assorted-sandwich-2",
     "categorySlug": "dessert",
     "name": "Assorted Sandwich",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 20,
+    "description": "RM20 to RM35 for 16 pieces.",
     "image": "/products/dessert/dessert-assorted-sandwich-2.webp",
     "hideSizeSelector": true
   },
@@ -887,8 +887,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-cheesetart-montok",
     "categorySlug": "dessert",
     "name": "Cheesetart Montok",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 38,
+    "description": "RM38 for 25 pieces.",
     "image": "/products/dessert/dessert-cheesetart-montok.webp",
     "hideSizeSelector": true
   },
@@ -896,8 +896,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-cheesetart-separa-montok",
     "categorySlug": "dessert",
     "name": "Cheesetart Separa Montok",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 30,
+    "description": "RM30 for 25 pieces.",
     "image": "/products/dessert/dessert-cheesetart-separa-montok.webp",
     "hideSizeSelector": true
   },
@@ -905,8 +905,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-congo-bars",
     "categorySlug": "dessert",
     "name": "Congo Bars",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 40,
+    "description": "Size 8 - RM40.",
     "image": "/products/dessert/dessert-congo-bars.webp",
     "hideSizeSelector": true
   },
@@ -914,8 +914,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-congo-bars-2",
     "categorySlug": "dessert",
     "name": "Congo Bars",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 40,
+    "description": "Size 8 - RM40.",
     "image": "/products/dessert/dessert-congo-bars-2.webp",
     "hideSizeSelector": true
   },
@@ -923,8 +923,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-creampuff-custard",
     "categorySlug": "dessert",
     "name": "Creampuff Custard",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 30,
+    "description": "RM30 for 50 pieces.",
     "image": "/products/dessert/dessert-creampuff-custard.webp",
     "hideSizeSelector": true
   },
@@ -950,8 +950,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-hokaido-cupcake-pandan-vanilla-red-velvet",
     "categorySlug": "dessert",
     "name": "Hokaido Cupcake Pandan Vanilla Red Velvet",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 30,
+    "description": "RM30 for 25 pieces.",
     "image": "/products/dessert/dessert-hokaido-cupcake-pandan-vanilla-red-velvet.webp",
     "hideSizeSelector": true
   },
@@ -959,8 +959,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-kek-batik-choc",
     "categorySlug": "dessert",
     "name": "Kek Batik Choc",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "Size 8 - RM35.",
     "image": "/products/dessert/dessert-kek-batik-choc.webp",
     "hideSizeSelector": true
   },
@@ -977,8 +977,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-kek-choc-merelit",
     "categorySlug": "dessert",
     "name": "Kek Choc Merelit",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 70,
+    "description": "Size 8 - RM70.",
     "image": "/products/dessert/dessert-kek-choc-merelit.webp",
     "hideSizeSelector": true
   },
@@ -986,8 +986,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-kek-pisang-cheese",
     "categorySlug": "dessert",
     "name": "Kek Pisang Cheese",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 40,
+    "description": "Size 9 - RM40.",
     "image": "/products/dessert/dessert-kek-pisang-cheese.webp",
     "hideSizeSelector": true
   },
@@ -1004,8 +1004,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-marble-klasik-butter-oren",
     "categorySlug": "dessert",
     "name": "Marble Klasik Butter Oren",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "Size 8 - RM35.",
     "image": "/products/dessert/dessert-marble-klasik-butter-oren.webp",
     "hideSizeSelector": true
   },
@@ -1013,8 +1013,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-marble-klasik-butter-oren-2",
     "categorySlug": "dessert",
     "name": "Marble Klasik Butter Oren",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "Size 8 - RM35.",
     "image": "/products/dessert/dessert-marble-klasik-butter-oren-2.webp",
     "hideSizeSelector": true
   },
@@ -1031,8 +1031,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-nuttela-oat-bar",
     "categorySlug": "dessert",
     "name": "Nuttela Oat Bar",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 45,
+    "description": "Size 8 - RM45.",
     "image": "/products/dessert/dessert-nuttela-oat-bar.webp",
     "hideSizeSelector": true
   },
@@ -1040,8 +1040,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-nuttela-oat-bar-2",
     "categorySlug": "dessert",
     "name": "Nuttela Oat Bar",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 45,
+    "description": "Size 8 - RM45.",
     "image": "/products/dessert/dessert-nuttela-oat-bar-2.webp",
     "hideSizeSelector": true
   },
@@ -1049,8 +1049,8 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-puteri-ayu-choc-cheese",
     "categorySlug": "dessert",
     "name": "Puteri Ayu Choc Cheese",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "RM35 for 25 pieces.",
     "image": "/products/dessert/dessert-puteri-ayu-choc-cheese.webp",
     "hideSizeSelector": true
   },
@@ -1058,28 +1058,43 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "dessert-slice-cake-bajet-pandan-gula-melaka-blueberry",
     "categorySlug": "dessert",
     "name": "Slice Cake Bajet (pandan Gula Melaka, Blueberry",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "Size 9 - RM35, Size 12 - RM55.",
     "image": "/products/dessert/dessert-slice-cake-bajet-pandan-gula-melaka-blueberry.webp",
-    "hideSizeSelector": true
+    "hideSizeSelector": false,
+    "priceBySizeRm": {
+      "9": 35,
+      "12": 55
+    },
+    "availableSizesIn": [9, 12]
   },
   {
     "id": "dessert-slice-cake-bajet-pandan-gula-melaka-blueberry-2",
     "categorySlug": "dessert",
     "name": "Slice Cake Bajet (pandan Gula Melaka, Blueberry,",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "Size 9 - RM35, Size 12 - RM55.",
     "image": "/products/dessert/dessert-slice-cake-bajet-pandan-gula-melaka-blueberry-2.webp",
-    "hideSizeSelector": true
+    "hideSizeSelector": false,
+    "priceBySizeRm": {
+      "9": 35,
+      "12": 55
+    },
+    "availableSizesIn": [9, 12]
   },
   {
     "id": "dessert-slice-cake-bajet-pandan-gula-melaka-blueberry-vanilla-oreo",
     "categorySlug": "dessert",
     "name": "Slice Cake Bajet (pandan Gula Melaka, Blueberry, Vanilla Oreo",
-    "startingPriceRm": 25,
-    "description": "From RM25.",
+    "startingPriceRm": 35,
+    "description": "Size 9 - RM35, Size 12 - RM55.",
     "image": "/products/dessert/dessert-slice-cake-bajet-pandan-gula-melaka-blueberry-vanilla-oreo.webp",
-    "hideSizeSelector": true
+    "hideSizeSelector": false,
+    "priceBySizeRm": {
+      "9": 35,
+      "12": 55
+    },
+    "availableSizesIn": [9, 12]
   },
   {
     "id": "double-premium-cake-choc-hazelnut",
@@ -1190,12 +1205,12 @@ export const CAKE_PRODUCTS: CakeProduct[] = [
     "id": "pavlova-cake-pavlova-cake",
     "categorySlug": "pavlova-cake",
     "name": "Pavlova Cake",
-    "startingPriceRm": 75,
-    "description": "Available sizes: 9\" RM75.",
+    "startingPriceRm": 95,
+    "description": "Available sizes: 9\" RM95.",
     "image": "/products/pavlova-cake/pavlova-cake-pavlova-cake.webp",
     "hideSizeSelector": false,
     "priceBySizeRm": {
-      "9": 75
+      "9": 95
     },
     "availableSizesIn": [
       9
